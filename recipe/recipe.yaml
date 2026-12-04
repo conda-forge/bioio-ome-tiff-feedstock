@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bioio-ome-tiff
-  version: "2.0.0"
+  version: "2.0.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bioio_ome_tiff-${{ version }}.tar.gz
-  sha256: e0e6aa3ed906e8ceebd1b7fef80b5dad5c8c0373a7b5d3a34ea5598185a1553b
+  sha256: dcf3488ed2355ae85c105c32531448a55415290e8a4fbfb6d9a67b58d33c0884
 
 build:
   number: 0
